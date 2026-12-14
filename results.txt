@@ -1,0 +1,18 @@
+Scanned 20000 accounts in 2.3556 seconds. Total findings: 1391055.
+Scanned 20000 accounts in 0.8142 seconds. Total findings: 1391055. Size of MPI world: 2.
+Scanned 20000 accounts in 0.5085 seconds. Total findings: 1391055. Size of MPI world: 4.
+Scanned 20000 accounts in 0.5864 seconds. Total findings: 1391055. Size of MPI world: 6.
+Scanned 20000 accounts in 0.6681 seconds. Total findings: 1391055. Size of MPI world: 8.
+Scanned 20000 accounts in 0.7308 seconds. Total findings: 1391055. Size of MPI world: 12.
+Scanned 20000 accounts in 1.8203 seconds. Total findings: 1391055.
+Scanned 20000 accounts in 0.7010 seconds. Total findings: 1391055. Size of MPI world: 2.
+Scanned 20000 accounts in 0.4729 seconds. Total findings: 1391055. Size of MPI world: 4.
+Scanned 20000 accounts in 0.3968 seconds. Total findings: 1391055. Size of MPI world: 6.
+Scanned 20000 accounts in 0.5127 seconds. Total findings: 1391055. Size of MPI world: 8.
+Scanned 20000 accounts in 0.4078 seconds. Total findings: 1391055. Size of MPI world: 12.
+Scanned 20000 accounts in 1.2262 seconds. Total findings: 1391055.
+Scanned 20000 accounts in 0.6799 seconds. Total findings: 1391055. Size of MPI world: 2.
+Scanned 20000 accounts in 0.4729 seconds. Total findings: 1391055. Size of MPI world: 4.
+Scanned 20000 accounts in 0.3549 seconds. Total findings: 1391055. Size of MPI world: 6.
+Scanned 20000 accounts in 0.3514 seconds. Total findings: 1391055. Size of MPI world: 8.
+Scanned 20000 accounts in 0.5514 seconds. Total findings: 1391055. Size of MPI world: 12.

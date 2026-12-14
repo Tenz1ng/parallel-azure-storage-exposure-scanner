@@ -8,7 +8,7 @@ def check_public_blob_access(account):
         return None
     
 def check_public_network_access(account):
-    if account.get('properties', {}).get('publicNetworkAccess') == "Enabled":
+    if account.get('properties', {}).get('publicNetworkAccess') != "Disabled":
         return {
             "finding": "Storage account allows public network access",
             "remediation": "Disable public network access where possible and use private endpoints."

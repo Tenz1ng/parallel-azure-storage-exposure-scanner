@@ -1,0 +1,30 @@
+Scanned 20000 accounts in 2.1420 seconds. Total findings: 1391055.
+Scanned 20000 accounts in 0.7019 seconds. Total findings: 1391055. Size of MPI world: 2.
+Scanned 20000 accounts in 0.4985 seconds. Total findings: 1391055. Size of MPI world: 4.
+Scanned 20000 accounts in 0.3984 seconds. Total findings: 1391055. Size of MPI world: 6.
+Scanned 20000 accounts in 0.4042 seconds. Total findings: 1391055. Size of MPI world: 8.
+Scanned 20000 accounts in 0.7594 seconds. Total findings: 1391055. Size of MPI world: 12.
+Scanned 20000 accounts in 1.8887 seconds. Total findings: 1391055.
+Scanned 20000 accounts in 0.6592 seconds. Total findings: 1391055. Size of MPI world: 2.
+Scanned 20000 accounts in 0.5053 seconds. Total findings: 1391055. Size of MPI world: 4.
+Scanned 20000 accounts in 0.4469 seconds. Total findings: 1391055. Size of MPI world: 6.
+Scanned 20000 accounts in 0.5736 seconds. Total findings: 1391055. Size of MPI world: 8.
+Scanned 20000 accounts in 0.7508 seconds. Total findings: 1391055. Size of MPI world: 12.
+Scanned 20000 accounts in 1.8830 seconds. Total findings: 1391055.
+Scanned 20000 accounts in 0.6620 seconds. Total findings: 1391055. Size of MPI world: 2.
+Scanned 20000 accounts in 0.4785 seconds. Total findings: 1391055. Size of MPI world: 4.
+Scanned 20000 accounts in 0.3702 seconds. Total findings: 1391055. Size of MPI world: 6.
+Scanned 20000 accounts in 0.4562 seconds. Total findings: 1391055. Size of MPI world: 8.
+Scanned 20000 accounts in 0.5559 seconds. Total findings: 1391055. Size of MPI world: 12.
+Scanned 20000 accounts in 2.1581 seconds. Total findings: 1391055.
+Scanned 20000 accounts in 0.5840 seconds. Total findings: 1391055. Size of MPI world: 2.
+Scanned 20000 accounts in 0.5168 seconds. Total findings: 1391055. Size of MPI world: 4.
+Scanned 20000 accounts in 0.3865 seconds. Total findings: 1391055. Size of MPI world: 6.
+Scanned 20000 accounts in 0.4766 seconds. Total findings: 1391055. Size of MPI world: 8.
+Scanned 20000 accounts in 0.5950 seconds. Total findings: 1391055. Size of MPI world: 12.
+Scanned 20000 accounts in 2.1163 seconds. Total findings: 1391055.
+Scanned 20000 accounts in 0.6595 seconds. Total findings: 1391055. Size of MPI world: 2.
+Scanned 20000 accounts in 0.5151 seconds. Total findings: 1391055. Size of MPI world: 4.
+Scanned 20000 accounts in 0.5047 seconds. Total findings: 1391055. Size of MPI world: 6.
+Scanned 20000 accounts in 0.4419 seconds. Total findings: 1391055. Size of MPI world: 8.
+Scanned 20000 accounts in 0.6864 seconds. Total findings: 1391055. Size of MPI world: 12.
