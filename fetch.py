@@ -1,3 +1,5 @@
+# Sequential fetch: gets container and diagnostic data from Azure one account at a time
+
 import time
 from azure.mgmt.storage import StorageManagementClient
 from azure.mgmt.monitor import MonitorManagementClient

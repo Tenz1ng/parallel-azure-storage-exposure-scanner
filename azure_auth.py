@@ -1,3 +1,5 @@
+# Signs in to Azure using DefaultAzureCredential (works with az login)
+
 from azure.identity import DefaultAzureCredential
 
 def get_credential():

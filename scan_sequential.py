@@ -1,3 +1,5 @@
+#Sequential baseline: loads and checks all accounts in one process
+
 import json
 import sys
 import time

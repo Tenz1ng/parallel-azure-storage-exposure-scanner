@@ -1,3 +1,5 @@
+# The six security checks and scan_account(), which runs all of them on one account
+
 def check_public_blob_access(account):
     if account.get('properties', {}).get('allowBlobPublicAccess') is True:
         return {

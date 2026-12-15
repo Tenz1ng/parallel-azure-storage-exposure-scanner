@@ -1,3 +1,4 @@
+# Threaded fetch: splits accounts across threads (round-robin), start() and join()
 import time
 import threading
 import sys

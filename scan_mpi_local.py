@@ -1,3 +1,5 @@
+# MPI design B: each rank loads its own part file (no scatter), results combined with reduce
+
 import json
 import sys
 from mpi4py import MPI

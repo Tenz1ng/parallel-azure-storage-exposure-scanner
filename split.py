@@ -1,3 +1,5 @@
+# Splits an accounts file into one part file per MPI process
+
 import json
 import sys
 

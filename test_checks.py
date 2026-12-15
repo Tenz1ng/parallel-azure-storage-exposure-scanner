@@ -1,3 +1,4 @@
+# Correctness test: a bad account should give 6 findings and a good account 0
 from checks import scan_account
 bad_account = {
     "name": "tgbadstorage01",

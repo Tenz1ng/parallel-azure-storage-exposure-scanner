@@ -1,3 +1,5 @@
+# MPI design A: rank 0 loads the data and scatters it, results combined with reduce
+
 import json
 import sys
 from mpi4py import MPI

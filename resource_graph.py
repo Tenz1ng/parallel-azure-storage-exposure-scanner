@@ -1,3 +1,5 @@
+# Finds all storage accounts in the subscription with one Azure Resource Graph query
+
 from azure.mgmt.resourcegraph import ResourceGraphClient
 from azure.mgmt.resourcegraph.models import QueryRequest
 from config import subscription_id
